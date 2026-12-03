@@ -8,11 +8,11 @@ Toby Dussek - Framework Training
 * 4:30 end of day
 
 ### Thursday
-- Welcome, introductions and tech check
-  -  https://jupyter.org/try-jupyter
-- course repository: https://github.com/onionmccabbage/dataAnalysisDec26
-- All data used on this course is either already public or fictional
-- Some recording is happening to support attendee needs
+> Welcome, introductions and tech check
+  >  https://jupyter.org/try-jupyter
+> course repository: https://github.com/onionmccabbage/dataAnalysisDec26
+> All data used on this course is either already public or fictional
+> Some recording is happening to support attendee needs
 #### Python
 - Ways to write Python
 - Core data types and syntax in Python
