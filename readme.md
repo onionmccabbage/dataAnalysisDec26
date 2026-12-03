@@ -3,7 +3,7 @@
 Toby Dussek - Framework Training
 * 9:30 start
 * 11:00 break for 15 mins
-* 12:30 lunc for 1 hr
+* 12:30 lunch for 1 hr
 * 3:00 break for 15 mins
 * 4:30 end of day
 
@@ -15,8 +15,8 @@ Toby Dussek - Framework Training
 > Some recording is happening to support attendee needs
 #### Python
 - Ways to write Python
-- Core data types and syntax in Python
-- Flow control statements
+> Core data types and syntax in Python
+> Flow control statements
 - Defining and using functions
 - The Python standard library and additional libraries
 - review exercise
@@ -44,6 +44,7 @@ Toby Dussek - Framework Training
 - review exercise
 - Data aggregation queries (groupby() method)
 - Exploratory analysis of datasets
+- JSON etc.
 
 ### Monday
 #### More Pandas
