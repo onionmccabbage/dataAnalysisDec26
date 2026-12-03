@@ -18,14 +18,14 @@ Toby Dussek - Framework Training
 > Core data types and syntax in Python
 > Flow control statements
 - Defining and using functions
-- The Python standard library and additional libraries
-- review exercise
-- after lunch: summarise the morning
+> The Python standard library and additional libraries
+> review exercise
+> after lunch: summarise the morning
 - Working with data:
-    - Iteration and list comprehensions
+    > Iteration and list comprehensions
     - Accessing raw data (CSV, JSON)
     - Working with dates and times
-- Basics of Object-Oriented Programming in Python
+> Basics of Object-Oriented Programming in Python
 #### A slice of NumPy
 - Working with NumPy arrays
 - Essential operations with arrays
@@ -33,6 +33,7 @@ Toby Dussek - Framework Training
 - Stats with NumPy
 
 ### Friday
+- see other places we might use Python and Notebooks
 #### Playing with Pandas
 - Working with table-like data in pandas
 - Essential operations with Series and DataFrame objects

@@ -20,3 +20,11 @@ i
 s = '4532.6523' # this is a string (round down)
 d = makeInt(s)
 print(  d  )
+
+## import
+# importing our own code
+import utility as util # we often give short names to imported stuff
+
+# we may use the imorted functionality
+n = util.showToday()
+print(n)
