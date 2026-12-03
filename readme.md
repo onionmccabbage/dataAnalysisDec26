@@ -20,6 +20,7 @@ Toby Dussek - Framework Training
 - Defining and using functions
 - The Python standard library and additional libraries
 - review exercise
+- after lunch: summarise the morning
 - Working with data:
     - Iteration and list comprehensions
     - Accessing raw data (CSV, JSON)
