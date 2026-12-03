@@ -11,6 +11,7 @@ Toby Dussek - Framework Training
 - Welcome, introductions and tech check
 - course repository: https://github.com/onionmccabbage/dataAnalysisDec26
 - All data used on this course is either already public or fictional
+- Recording is happening to support attendee needs
 #### Python
 - Core data types and syntax in Python
 - Flow control statements
