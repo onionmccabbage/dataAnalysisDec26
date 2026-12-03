@@ -1,4 +1,4 @@
-## Review Exercise 1
+## Review Exercise 1   30 mins (until 3:55)
 This is an opportunity to explore Python however you like. Use this as an opportunity to think about how you might deal with the challenges presented.
 
 Alter these ideas to suit your own thinking
