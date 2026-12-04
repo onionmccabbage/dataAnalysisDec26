@@ -1,5 +1,8 @@
 ## Review 4 (Data analysis)
 
+40 minutes until about 4:10 ish
+
+
 * Create a new Jupyter Notebook and rename it 'review2_flights'
 * read in external data (data/usa_flights_big.csv) into a data frame 
 * show the description()
