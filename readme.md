@@ -34,7 +34,7 @@ Toby Dussek - Framework Training
 
 ### Friday
 > see other places we might use Python and Notebooks
-  - Jupyter local
+  > Jupyter local
 #### Playing with Pandas
 - need idea about application
   - e.g. why function may or may not have brackets
@@ -44,10 +44,10 @@ Toby Dussek - Framework Training
 > Loading data into DataFrame objects
 - Understanding indexing and slicing
 - Sort and filter
-  - show local Jupyter and imports
-  - load Excel into df
-  - show renaming the column headings
-  - filter the results
+  > show local Jupyter and imports
+  > load Excel into df
+  > show renaming the column headings
+  > filter the results
 > most operations are not in-place operations
 > Summary statistics for DataFrame objects: describe() or .mean .sum etc
 - review exercise
