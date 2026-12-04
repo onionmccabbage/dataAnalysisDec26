@@ -28,3 +28,21 @@ import utility as util # we often give short names to imported stuff
 # we may use the imorted functionality
 n = util.showToday()
 print(n)
+
+
+# we need stuff here
+def fn():
+    pass
+
+# other bits go here
+def other():
+    pass
+
+
+
+
+
+
+
+
+
