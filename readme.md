@@ -34,7 +34,10 @@ Toby Dussek - Framework Training
 
 ### Friday
 - see other places we might use Python and Notebooks
+  - Jupyter local
 #### Playing with Pandas
+- need idea about application
+  - e.g. why function may or may not have brackets
 - Working with table-like data in pandas
 - Essential operations with Series and DataFrame objects
 - Loading data into DataFrame objects
