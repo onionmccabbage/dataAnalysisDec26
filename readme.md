@@ -43,21 +43,22 @@ Toby Dussek - Framework Training
   > every dataframe is made up of columns which are Series (on data type)
 > Loading data into DataFrame objects
 - Understanding indexing and slicing
-- Sort and filter
+> Sort and filter
   > show local Jupyter and imports
   > load Excel into df
   > show renaming the column headings
   > filter the results
 > most operations are not in-place operations
 > Summary statistics for DataFrame objects: describe() or .mean .sum etc
-- review exercise
-- aggregating (agg)
-- dates
-- Data aggregation queries (groupby() method)
+> review exercise
+> aggregating (agg)
+> dates
+> Data aggregation queries (groupby() method)
 - Exploratory analysis of datasets
 - JSON etc.
 
 ### Monday
+- ensure examples have real world application
 #### More Pandas
 - Cleaning data
 - Data visualisation

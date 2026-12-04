@@ -38,6 +38,14 @@ def fn():
 def other():
     pass
 
+# a nice pretty idea
+name = 'Python'
+result = 'done'
+n = 1244234.45853433243532345656
+print(f'The result is {result} using {name} gives us {n:0.2f}')
+
+
+
 
 
 
