@@ -33,18 +33,23 @@ Toby Dussek - Framework Training
 - Stats with NumPy
 
 ### Friday
-- see other places we might use Python and Notebooks
+> see other places we might use Python and Notebooks
   - Jupyter local
 #### Playing with Pandas
 - need idea about application
   - e.g. why function may or may not have brackets
-- Working with table-like data in pandas
-- Essential operations with Series and DataFrame objects
-- Loading data into DataFrame objects
+> Working with table-like data in pandas
+> Essential operations with Series and DataFrame objects
+  > every dataframe is made up of columns which are Series (on data type)
+> Loading data into DataFrame objects
 - Understanding indexing and slicing
 - Sort and filter
-- in-place operations
-- Summary statistics for DataFrame objects
+  - show local Jupyter and imports
+  - load Excel into df
+  - show renaming the column headings
+  - filter the results
+> most operations are not in-place operations
+> Summary statistics for DataFrame objects: describe() or .mean .sum etc
 - review exercise
 - Data aggregation queries (groupby() method)
 - Exploratory analysis of datasets
