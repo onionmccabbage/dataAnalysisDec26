@@ -51,6 +51,7 @@ Toby Dussek - Framework Training
 > most operations are not in-place operations
 > Summary statistics for DataFrame objects: describe() or .mean .sum etc
 - review exercise
+- dates
 - Data aggregation queries (groupby() method)
 - Exploratory analysis of datasets
 - JSON etc.
