@@ -69,7 +69,7 @@ Toby Dussek - Framework Training
                        ):
       print(df)
 #### More Pandas
-- Cleaning data
+> Cleaning data
 - Data visualisation
 - Join/merge operations with DataFrames
 - Working with text data
