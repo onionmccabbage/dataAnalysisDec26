@@ -1,6 +1,6 @@
 ### Review Exercise 3
 
-* In a new notebook, import the usual stuff then load in data from 'cohortb.csv'
+* In a new notebook, import the usual stuff then load in data from 'cohort_b.csv'
 * Set the dates to be the index
 * Explore with describe() and info()
 * Make sure you have actual dates rather than string values
@@ -9,10 +9,10 @@
 * Also load in the 'long_term.csv' and prepare it in the same way (date index, columns renamed)
 * (you may need to download it from the 'data' folder in the repository)
 * Consider the comparative statistics from these two data sources
-  * compare mean, std etc. - are they similar or disparate?
-  * how do the overall date ranges compare?
+  * compare mean, std etc. - are they subjectively similar or disparate?
+  * how do the overall date ranges compare? (same or different)
 * Use 'merge', 'join' or 'concat' to combine these two data sets
-* Deal with the NaN values, either with dropna or however you like
+* Deal with the NaN values, either with dropna() or however you like
 * Carry out some aggregate statistical analysis of this combined data
 
 ##### Optional
