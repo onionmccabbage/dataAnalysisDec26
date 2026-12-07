@@ -70,10 +70,10 @@ Toby Dussek - Framework Training
       print(df)
 #### More Pandas
 > Cleaning data
-- Data visualisation
+> Data visualisation
 > Join/merge operations with DataFrames
 - Working with text data
-- Working with Time Series data
+> Working with Time Series data
 - review exercise
 #### Doing Databases
 - SQL and pandas
