@@ -59,6 +59,15 @@ Toby Dussek - Framework Training
 
 ### Monday
 - ensure examples have real world application
+- resolve: how to display entire dataframe
+  - pd.set_option('display.max_columns', None)
+  - pd.set_option('display.max_rows', None)
+- Alternatively:
+  - with pd.option_context('display.max_rows', None,
+                       'display.max_columns', None,
+                       'display.precision', 3,
+                       ):
+      print(df)
 #### More Pandas
 - Cleaning data
 - Data visualisation
@@ -78,4 +87,5 @@ Toby Dussek - Framework Training
 
 #### End of course feedback
 - we greatly value your feedback about this course
+  - https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=e_W03kuia0Of7lReNqN5xj8zt_gN5ypBgnaPclXpL19UNUFCRThFUTM1WEhRR0ZDMUY1SEVDNDQxVy4u
 
