@@ -80,6 +80,9 @@ Toby Dussek - Framework Training
 - Working with relational databases
 - SQL for Big Data in Python: PySpark, Polars and DuckDB
 
+### Filter data
+- then calculate a column with e.g. percentage
+
 ### Resources
 - https://www.python.org/
 - https://pandas.pydata.org/
