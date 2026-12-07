@@ -71,7 +71,7 @@ Toby Dussek - Framework Training
 #### More Pandas
 > Cleaning data
 - Data visualisation
-- Join/merge operations with DataFrames
+> Join/merge operations with DataFrames
 - Working with text data
 - Working with Time Series data
 - review exercise
