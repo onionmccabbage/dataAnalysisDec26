@@ -70,7 +70,7 @@ Toby Dussek - Framework Training
       print(df)
 #### More Pandas
 > Cleaning data
-> Data visualisation
+> Data visualisation (charts)
 > Join/merge operations with DataFrames
 - Working with text data
 > Working with Time Series data
