@@ -14,17 +14,17 @@ Toby Dussek - Framework Training
 > All data used on this course is either already public or fictional
 > Some recording is happening to support attendee needs
 #### Python
-- Ways to write Python
+> Ways to write Python
 > Core data types and syntax in Python
 > Flow control statements
-- Defining and using functions
+> Defining and using functions
 > The Python standard library and additional libraries
 > review exercise
 > after lunch: summarise the morning
-- Working with data:
+> Working with data:
     > Iteration and list comprehensions
     - Accessing raw data (CSV, JSON)
-    - Working with dates and times
+    > Working with dates and times
 > Basics of Object-Oriented Programming in Python
 #### A slice of NumPy
 - Working with NumPy arrays
@@ -42,7 +42,7 @@ Toby Dussek - Framework Training
 > Essential operations with Series and DataFrame objects
   > every dataframe is made up of columns which are Series (on data type)
 > Loading data into DataFrame objects
-- Understanding indexing and slicing
+> Understanding indexing and slicing
 > Sort and filter
   > show local Jupyter and imports
   > load Excel into df
@@ -74,7 +74,7 @@ Toby Dussek - Framework Training
 > Join/merge operations with DataFrames
 - Working with text data
 > Working with Time Series data
-- review exercise
+> review exercise
 #### Doing Databases
 - SQL and pandas
 - Working with relational databases
