@@ -1,5 +1,7 @@
 ### Review Exercise 3
 
+#### 50 minutes (until 2:50)
+
 * In a new notebook, import the usual stuff then load in data from 'cohort_b.csv'
 * Set the dates to be the index
 * Explore with describe() and info()
